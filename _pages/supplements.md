@@ -16,13 +16,13 @@ Each of these has its own guide page with commentary, figures and interactive fi
 
 ### Echoes of Josquin: Palestrina's Missa Benedicta es and the Digital Ear
 
-Richard Freedman, published in *Die Tonkunst* 19/4 (2025).
+Richard Freedman, published in *Die Tonkunst* 19 (2025): 326-42.
 
 [View guide and figures]({{ "/palestrina_josquin/" | relative_url }})
 
 ### Digital Tonalities: Exploring the Sounds of Renaissance Music through the Imitation Mass
 
-Richard Freedman, published in *Die Tonkunst* 20 (2026).
+Richard Freedman, published in *Die Tonkunst* 20 (2026): 258-72.
 
 [View guide and figures]({{ "/tonkunst_tonalities/" | relative_url }})
 
