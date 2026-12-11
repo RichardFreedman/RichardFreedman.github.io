@@ -36,3 +36,16 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* ==========================================================================
+   Site customizations (richardfreedman.github.io)
+   Tighter header menu so all page links fit on one line.
+   ========================================================================== */
+
+.greedy-nav a,
+.greedy-nav #theme-toggle > button {
+  margin: 0 0.55rem;
+}
+
+.masthead__menu-item--lg {
+  padding-right: 0.75em;
+}
