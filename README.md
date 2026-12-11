@@ -26,6 +26,14 @@ Marcel Klinke (University of Heidelberg) and Richard Freedman, published in *Ear
 
 [View guide and figures](daser_lasso/README.md)
 
+### The Lost Voices Project in 2026: Reflections on a Decade of Digital of Reconstruction of Renaissance Music
+
+Published in *Musica Iagellonica* (2026)
+
+[View guide and figures](reconstructions_10_years_later/README.md)
+
+View Notebook HTML version (with interactive figures and code) [here](reconstructions_10_years_later/Reconstructions_10_Years_Later.html).
+
 ## Other Interactive Files
 
 These folders each contain one or more standalone interactive HTML files.
