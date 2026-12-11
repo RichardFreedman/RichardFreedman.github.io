@@ -11,6 +11,8 @@ This repository contains the musical examples and visualizations that accompany 
 The visualizations were produced with Python libraries such as CRIM Intervals and Plotly Express, using a Jupyter Notebook.  Below we provide an interactive HTML version, with non-functional code blocks hidden by default, but visible by clicking the 'arrow' icon beside the "Code" block.  The various charts (including several supplementary ones not used in the article are interactive). 
 
 [**→ View the Complete Notebook as HTML**](https://richardfreedman.github.io/daser_lasso/daser_ecce_nunc_notebook.html)
+
+
 <!--
  Test 1: Root relative 
 [Test 1](./josquin_benedicta_ngrams_visualization.html)
