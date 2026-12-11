@@ -47,7 +47,7 @@ Reviewed by:
 
 “The Lost Voices Project in 2026: Reflections on a Decade of Digital Reconstruction of Renaissance Music,” *Musica Iagellonica* (2026). **[Digital Supplement]({{ "/reconstructions_ten_years/" | relative_url }})**
 
-“Digital Tonalities: Exploring the Sounds of Renaissance Music through the Imitation Mass,” *Die Tonkunst* 20 (2026). **[Digital Supplement]({{ "/tonkunst_tonalities/" | relative_url }})**
+“Digital Tonalities: Exploring the Sounds of Renaissance Music through the Imitation Mass,” *Die Tonkunst* 20 (2026), 258-72. **[Digital Supplement]({{ "/tonkunst_tonalities/" | relative_url }})**
 
 (with Emilio M. Sanfilippo, Augustin Braud and Alessandro Mosca), “A Preliminary Investigation on Event Modeling in Music: Performances and Their Reception,” in *SWODCH: Fifth International Workshop on Semantic Web and Ontology Design for Cultural Heritage*, Joint Ontology Workshops (JOWO) Episode XI, co-located with FOIS 2025, Catania, Italy, September 8–9, 2025. [hal-05533910](https://hal.science/hal-05533910)
 
