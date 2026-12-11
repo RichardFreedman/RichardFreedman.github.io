@@ -23,7 +23,7 @@ I am Professor of Music and John C. Whitehead '43 Professor of Humanities at Hav
 
 See [Projects]({{ "/projects/" | relative_url }}) for more.
 
-Recent fellowships and visiting appointments include an affiliation as Distinguished Fellow at the Hebrew University of Jerusalem (2024–2026), time asMacGeorge Fellow at the University of Melbourne and Max Kade Visiting Professor at Heidelberg University (both Fall 2026), and Visiting Professor at the University of Pennsylvania (Spring 2026).
+Recent fellowships and visiting appointments include an affiliation as Distinguished Fellow at the Hebrew University of Jerusalem (2024–2026), time as MacGeorge Fellow at the University of Melbourne and Max Kade Visiting Professor at Heidelberg University (both Fall 2026), and Visiting Professor at the University of Pennsylvania (Spring 2026).
 
 ## Digital supplements
 
