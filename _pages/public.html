@@ -1,0 +1,26 @@
+---
+layout: archive
+title: "Public Lectures and Education"
+permalink: /public/
+author_profile: true
+redirect_from:
+  - /talks/
+---
+
+{% comment %}
+  This page is built from _data/public_lectures.yml. Edit that file, not this one.
+{% endcomment %}
+
+{% for sec in site.data.public_lectures %}
+  <h2>{% if sec.host_url %}<a href="{{ sec.host_url }}">{{ sec.section }}</a>{% else %}{{ sec.section }}{% endif %}</h2>
+  <ul>
+  {% for t in sec.items %}
+    {% assign title = t.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+    <li>
+      <strong>{% if t.url %}<a href="{{ t.url | relative_url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</strong>
+      {% if t.performers %}<br/>{{ t.performers }}{% endif %}
+      {% if t.date or t.note %}<br/><em>{{ t.date }}{% if t.date and t.note %} · {% endif %}{{ t.note }}</em>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+{% endfor %}

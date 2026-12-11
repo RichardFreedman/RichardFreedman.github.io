@@ -1,3 +1,9 @@
+---
+title: "Echoes of Josquin: Digital Supplement"
+permalink: /palestrina_josquin/
+redirect_from:
+  - /palestrina_josquin/readMe.html
+---
 
 
 ## Musical Examples and Visualizations to Accompany "Echoes of Josquin:  Palestrina's Missa Benedicta es and the Digital Ear"

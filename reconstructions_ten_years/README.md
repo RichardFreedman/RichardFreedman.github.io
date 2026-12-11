@@ -1,3 +1,9 @@
+---
+title: "The Lost Voices Project in 2026: Digital Supplement"
+permalink: /reconstructions_ten_years/
+redirect_from:
+  - /reconstructions_ten_years/README.html
+---
 
 ## Musical Examples and Visualizations to Accompany “The Lost Voices Project in 2026:  Reflections on a Decade of Digital of Reconstruction of Renaissance Music”
 

@@ -1,0 +1,67 @@
+# Courses shown on /courses/, grouped by institution (in the order listed here).
+# Within an institution, courses with the same `category` are shown together
+# under that heading, in the order the categories first appear.
+#
+# Per course, only `title` is required. Leave out any other line you don't need.
+#   category:    heading to group under, e.g. "Introductory Courses"
+#   number:      course code, e.g. "MUSC 220"
+#   terms:       when taught, e.g. "Fall 2024, Spring 2026"
+#   description: one sentence
+#   syllabus:    a PDF in files/syllabi/ (write "/files/syllabi/name.pdf") or a full https:// link
+#   url:         course website, if any
+
+- institution: "Haverford College"
+  url: "https://www.haverford.edu/music"   # TODO: confirm department URL
+  courses:
+    - title: "Introduction to the History of Western Music"
+      category: "Introductory Courses"
+    - title: "Beethoven Then and Now"
+      category: "Introductory Courses"
+      description: "A first-year writing seminar."
+    - title: "Reading Jazz"
+      category: "Introductory Courses"
+      description: "A first-year writing seminar."
+
+    - title: "Thinking about Music"
+      category: "Courses for Intermediate and Advanced Students"
+      description: "Gateway course required of all music majors and minors."
+    - title: "Saints and Sinners: Musical Europe before 1400"
+      category: "Courses for Intermediate and Advanced Students"
+    - title: "Music, Ritual, and Representation, 1400–1600"
+      category: "Courses for Intermediate and Advanced Students"
+    - title: "Composers, Players, and Listeners in the 17th and 18th Centuries"
+      category: "Courses for Intermediate and Advanced Students"
+    - title: "Between Galant and Learned: Musical Life and the Enlightenment"
+      category: "Courses for Intermediate and Advanced Students"
+    - title: "Music, Myth, and Meaning in the 19th Century"
+      category: "Courses for Intermediate and Advanced Students"
+    - title: "Novelty and Renewal in 20th-Century Music"
+      category: "Courses for Intermediate and Advanced Students"
+
+    - title: "Encoding Music"
+      category: "Special Topics"
+      description: "The frontiers of music and data science: music as data, and data about music."
+    - title: "The Renaissance Text and Its Musical Readers"
+      category: "Special Topics"
+      description: "Chansons and madrigals of the fifteenth through early seventeenth centuries in light of Renaissance reading and writing."
+    - title: "Wagner’s Ring and the Modern World"
+      category: "Special Topics"
+      description: "Wagner’s life, music, and thought in the context of European culture."
+    - title: "Musical Voices of Asia"
+      category: "Special Topics"
+      description: "A comparative survey of music and culture in India, Indonesia, and Japan."
+    - title: "Music, Film, and Narrative"
+      category: "Special Topics"
+      description: "Music and cinematic representation in Europe and America during the first three decades of the sound film."
+    - title: "Strange Music: Aliens, Monsters and Ghosts in Opera and Film"
+      category: "Special Topics"
+      description: "Sonic representations of the sublime, uncanny, and monstrous."
+
+- institution: "University of Pennsylvania"
+  url: "https://music.sas.upenn.edu"
+  courses:
+    - title: "Encoding Music"
+      category: "Graduate Seminars"
+      description: "The frontiers of music and data science: music as data, and data about music."
+    - title: "Orlando’s Books: Music, Text, and Print in the Sixteenth Century"
+      category: "Graduate Seminars"

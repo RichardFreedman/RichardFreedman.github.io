@@ -1,0 +1,30 @@
+---
+layout: archive
+title: "Courses"
+permalink: /courses/
+author_profile: true
+redirect_from:
+  - /teaching/
+---
+
+{% comment %}
+  This page is built from _data/courses.yml. Edit that file, not this one.
+{% endcomment %}
+
+{% for inst in site.data.courses %}
+  <h2>{% if inst.url %}<a href="{{ inst.url }}">{{ inst.institution }}</a>{% else %}{{ inst.institution }}{% endif %}</h2>
+  {% assign groups = inst.courses | group_by: "category" %}
+  {% for g in groups %}
+    {% if g.name != "" %}<h3>{{ g.name }}</h3>{% endif %}
+    <ul>
+    {% for c in g.items %}
+      <li>
+        <strong>{% if c.number %}{{ c.number }}: {% endif %}{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</strong>
+        {% if c.terms %}<br/><em>{{ c.terms }}</em>{% endif %}
+        {% if c.description %}<br/>{{ c.description }}{% endif %}
+        {% if c.syllabus %}<br/><a href="{{ c.syllabus | relative_url }}">Syllabus</a>{% endif %}
+      </li>
+    {% endfor %}
+    </ul>
+  {% endfor %}
+{% endfor %}

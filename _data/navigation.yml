@@ -1,0 +1,24 @@
+# Order of links in the site header.
+# The home page (/) is the research profile in _pages/about.md.
+
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Digital Supplements"
+    url: /supplements/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Courses"
+    url: /courses/
+
+  - title: "Presentations"
+    url: /presentations/
+
+  - title: "Public Lectures"
+    url: /public/
+
+  - title: "CV"
+    url: /cv/

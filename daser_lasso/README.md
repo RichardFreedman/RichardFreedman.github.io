@@ -1,3 +1,9 @@
+---
+title: "Lasso Takes a Second Look: Digital Supplement"
+permalink: /daser_lasso/
+redirect_from:
+  - /daser_lasso/README.html
+---
 
 
 ## “Lasso takes a Second Look: An Imitation of an Imitation Mass?”

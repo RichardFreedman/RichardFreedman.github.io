@@ -1,3 +1,9 @@
+---
+title: "Digital Tonalities: Digital Supplement"
+permalink: /tonkunst_tonalities/
+redirect_from:
+  - /tonkunst_tonalities/README.html
+---
 
 
 ## Musical Examples and Visualizations to Accompany "Digital Tonalities:  Exploring The Sounds of the Renaissance Music through the Imitation Mass"
