@@ -113,7 +113,9 @@ Figure 7.  Top three pitch classes by durational weight for Du Chemin chansons w
 
 ![alt text](jpg/Recons_Fig_7_TopThreeTones.jpg)
 
-[**→ View Interactive Version**](tone_scatter.html)
+
+
+[**→ View Interactive Version**](https://richardfreedman.github.io/reconstructions_ten_years/tone_scatter.html)
 
 ---
 
@@ -145,7 +147,9 @@ Figure 12. Top three cadence goal tones in various combinations of final, backgr
 
 ![alt text](<jpg/Recons_Fig_12_TopThree Cadence Tones.jpg>)
 
-[**→ View Interactive Version**](cad_scatter.html)
+
+
+[**→ View Interactive Version**](https://richardfreedman.github.io/reconstructions_ten_years/cad_scatter.html)
 
 ---
 
@@ -154,7 +158,9 @@ Figure 13.  Bar chart showing proportion of normal (cantizans above tenorizans) 
 
 ![alt text](jpg/Recons_Fig_13_Tone_Class_Distribution_F1.jpg)
 
-[**→ View Interactive Version**](FC_Bar.html)
+
+
+[**→ View Interactive Version**](https://richardfreedman.github.io/reconstructions_ten_years/FC_Bar.html)
 
 ---
 
@@ -162,7 +168,8 @@ Figure 14.  Line chart showing the deviation from the average proportion of norm
 
 ![alt text](jpg/Recons_Fig_14_CadenceTypeProgress.jpg)
 
-[**→ View Interactive Version**](CF_Line.html)
+
+[**→ View Interactive Version**](https://richardfreedman.github.io/reconstructions_ten_years/CF_Line.html)
 
 ---
 
