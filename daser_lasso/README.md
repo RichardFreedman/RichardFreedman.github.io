@@ -7,6 +7,10 @@
 
 This repository contains the musical examples and visualizations that accompany the article "Lasso takes a Second Look:  An Imitation of an Imitation Mass?" by Marcel Klinke and Richard Freedman, published in *Early Music*. Many of them are interactive, and produced with [CRIM Intervals tools](https://github.com/HCDigitalScholarship/intervals), a software package developed by The CRIM Project Technical Team. 
 
+## Jupyter Notebook Visualizations
+The visualizations were produced with Python libraries such as CRIM Intervals and Plotly Express, using a Jupyter Notebook.  Below we provide an interactive HTML version, with non-functional code blocks hidden by default, but visible by clicking the 'arrow' icon beside the "Code" block.  The various charts (including several supplementary ones not used in the article are interactive). 
+
+[**→ View the Complete Notebook as HTML**](https://richardfreedman.github.io/daser_lasso/daser_ecce_nunc_notebook.html)
 <!--
  Test 1: Root relative 
 [Test 1](./josquin_benedicta_ngrams_visualization.html)

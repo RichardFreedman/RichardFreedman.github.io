@@ -10,7 +10,7 @@ This repository contains musical examples and visualizations that accompany the 
 
 The visualizations seen in various figures were produced with the Plotly Express library, in conjunction with CRIM Intervals and Jupyter Notebooks. The notebook used in this work is included in this repository.  But we also provide an interactive HTML version, with non-functional code blocks hidden by default, but visible by clicking the 'arrow' icon beside the "Code" block.  The various charts (including several supplementary ones not used in the article are interactive). 
 
-[**→ View the Complete Notebook as HTML**](reconstructions_ten_years/reconstructions_ten_years_outputs.html)
+[**→ View the Complete Notebook as HTML**](https://richardfreedman.github.io/reconstructions_ten_years/reconstructions_ten_years_outputs.html)
 
 ## Interactive HTML Figures
 
