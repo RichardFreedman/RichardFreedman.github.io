@@ -6,7 +6,8 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # "default", "air", "sunrise", "mint", "dirt", "contrast"
+site_theme               : "mint" # "default", "air", "sunrise", "mint", "dirt", "contrast"
+hide_footer              : true   # true hides the grey footer bar (Follow / GitHub / copyright) on every page
 title                    : "Richard Freedman"
 title_separator          : "-"
 name                     : &name "Richard Freedman"
@@ -17,19 +18,19 @@ repository               : "RichardFreedman/RichardFreedman.github.io"
 
 # Sidebar author profile. Blank fields are hidden.
 author:
-  avatar           : "profile.png"          # TODO: replace /images/profile.png with a real headshot
+  #avatar           : "profile.png"          # TODO: replace /images/profile.png with a real headshot
   name             : "Richard Freedman"
   pronouns         :
   bio              : "Professor of Music and John C. Whitehead '43 Professor of Humanities, Haverford College"
   location         : "Haverford, PA"
   employer         : "Haverford College"
-  uri              :                         # TODO: Haverford faculty page URL
+  uri              : https://www.haverford.edu/users/rfreedma
   email            :                         # TODO: add if you want it public
 
   # Academic websites
   academia         :
   googlescholar    :                         # TODO
-  orcid            :                         # TODO: https://orcid.org/xxxx-xxxx-xxxx-xxxx
+  orcid            : https://orcid.org/0000-0001-5550-3674
   researchgate     :
   zotero           :
 
@@ -139,8 +140,9 @@ defaults:
       type: portfolio
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       share: false
+      show_date: false   # hide the automatic "Published" date on projects
   # Article supplement guides (the README in each supplement folder).
   # Wider pages, no sidebar, so figures have room.
   - scope:

@@ -7,6 +7,6 @@ order: 2
 
 **Role:** Director and Developer, with Alexander Morgan, Oleh Shostak, Edgar Leon, Owen Yaggy and Charles Cross
 
-CRIM Intervals builds on music21 and pandas to turn MEI and MusicXML scores into tables of notes, intervals, n-grams, cadences and imitative "presentation types," ready for analysis and visualization. Most of the figures in the [digital supplements]({{ "/supplements/" | relative_url }}) were made with it.
+CRIM Intervals builds on music21 and Pandas to turn MEI and MusicXML scores into tables of notes, intervals, n-grams, cadences and imitative "presentation types," ready for analysis and visualization. Most of the figures in the [digital supplements]({{ "/supplements/" | relative_url }}) were made with it.
 
 Code and documentation: [github.com/HCDigitalScholarship/intervals](https://github.com/HCDigitalScholarship/intervals)

@@ -2,7 +2,7 @@
 title: "The Lost Voices Project"
 excerpt: "Digital editions, reconstructions, analysis and commentary for the chanson books of the Parisian printer Nicolas Du Chemin. Haverford College, 2011–2014. [digitalduchemin.org](https://digitalduchemin.org)"
 collection: portfolio
-order: 3
+order: 7
 ---
 
 **Role:** Director
@@ -17,6 +17,6 @@ Project site: [digitalduchemin.org](https://digitalduchemin.org)
 
 Related supplements:
 
-- [The Lost Voices Project in 2026]({{ "/reconstructions_ten_years/" | relative_url }})
-- [Du Chemin Texts]({{ "/duchemim_texts/DC_Text_Project.html" | relative_url }})
-- [Du Chemin Corpus: Modes, Ranges, and Cadences]({{ "/geneva_menehou/DuChemin_Geneva_Report_9_27_24.html" | relative_url }})
+- [The Lost Voices Project in 2026: Reflections on a Decade of Digital Reconstruction of Renaissance Music]({{ "/reconstructions_ten_years/" | relative_url }})
+- [Du Chemin Texts:  Analysis of Rhyme and Theme with TEI and Pandas]({{ "/duchemim_texts/DC_Text_Project.html" | relative_url }})
+
