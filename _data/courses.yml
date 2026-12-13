@@ -9,6 +9,7 @@
 #   description: one sentence
 #   syllabus:    a PDF in files/syllabi/ (write "/files/syllabi/name.pdf") or a full https:// link
 #   url:         course website, if any
+#   sessions:    optional list of sessions, one line each (shown as a sub-list)
 
 - institution: "Haverford College"
   url: "https://www.haverford.edu/music"   # TODO: confirm department URL
@@ -65,3 +66,31 @@
       description: "The frontiers of music and data science: music as data, and data about music."
     - title: "Orlando’s Books: Music, Text, and Print in the Sixteenth Century"
       category: "Graduate Seminars"
+
+- institution: "Workshops"
+  courses:
+    # Newest first.
+    - title: "Digital Tools for Music Study"
+      terms: "Heidelberg University, October 30–31, 2026"
+      description: "Jupyter notebooks and data that build from the basics of Python and data tables, through the analysis of encoded texts and scores, to experiments with Large Language Models."
+      url: "https://github.com/RichardFreedman/Heidelberg_Class"
+      sessions:
+        - "Python and Pandas Basics: notebooks, Python, and data tables"
+        - "The Beatles: a complete data workflow, to clean, tidy, query, and chart a real dataset"
+        - "TEI: encoded texts, reading XML, and finding patterns of rhyme"
+        - "MEI, music21, and CRIM Intervals: encoded music, from notes and intervals to patterns and corpora"
+        - "LLM Analysis: what Large Language Models can (and cannot) tell us about music"
+    - title: "Digital Approaches to Music, from Score to Archive"
+      terms: "University of Melbourne, Fall 2026. Created and presented by Richard Freedman, Dr. Daniel Russo-Batterham, and Dr. Nick Tochka"
+      description: "A series of hands-on workshops on music metadata: how to collect, clean, analyze, and interpret it with Python and Pandas, using case studies that include Melbourne collections, and how to think critically about the archives through which music is curated and shared."
+      url: "https://github.com/RichardFreedman/MelbourneWorkshops"
+      sessions:
+        - "August 27: Mood Machines: Listening for Yourself in Spotify (and Beyond)"
+        - "September 3: The Hidden History of Melbourne’s Musical Life"
+        - "September 10: The Grainger Museum: Exploring the Archive of a Melbourne Original"
+        - "September 17: The Sonic Archive of the Dunera Boys: What Jewish Musicians Brought to Australia"
+        - "September 24: Ethnographic Data in a Digital Age: Exploring the PARADISEC Project"
+    - title: "Studying Early Music with Computers: Tools, Formats, and Strategies"
+      terms: "AMS–NEH Summer Institute, New York University, June 14–27, 2026"
+      description: "Jupyter notebooks and data for my sessions at a two-week residential <a href=\"https://institutes.ams-net.org/about-the-2026-institute/\">institute</a> for higher education faculty on computational tools, digital formats, and machine-assisted methods for studying medieval, Renaissance, and Baroque music. Supported by the National Endowment for the Humanities and the American Musicological Society."
+      url: "https://github.com/RichardFreedman/AMS-NEH-Notebooks-Data"

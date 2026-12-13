@@ -7,12 +7,12 @@ A quick reference for updating richardfreedman.github.io. This file is not part 
 | Edit freely | Replace, don't hand-edit | Leave alone |
 |---|---|---|
 | `_pages/*.md`: home, CV, supplements list | Interactive `.html` files in supplement folders (re-export from the notebook) | `_layouts/`, `_includes/`, `_sass/`, `assets/` (theme) |
-| `_pages/publications.md`: all publications<br>`_pages/presentations.md`: lectures, workshops | Figures (`.svg`, `.jpg`) in supplement folders | `_pages/*.html` (list templates for projects, courses, public lectures) |
+| `_pages/publications.md`: all publications<br>`_pages/presentations.md`: lectures and presentations | Figures (`.svg`, `.jpg`) in supplement folders | `_pages/*.html` (list templates for projects, courses, public lectures) |
 | `_portfolio/*.md`: one per project | | `.github/workflows/`, `Gemfile` |
 | `<folder>/README.md`: each supplement guide | | `_site/`, `vendor/` (generated) |
 | `_config.yml`: name, sidebar profile, links | | |
 | `_data/navigation.yml`: header menu | | |
-| `_data/courses.yml`: courses and syllabus links | | |
+| `_data/courses.yml`: courses, syllabus links, and workshops | | |
 | `_data/public_lectures.yml`: pre-concert talks, outreach | | |
 
 **Rule of thumb:** if it ends in `.md` or `.yml`, it's content. Folders starting with `_` (other than `_pages`, `_portfolio` and `_data`) hold the theme.
@@ -62,7 +62,7 @@ Longer description, shown on the project's own page.
 
 ## Lectures and presentations: `_pages/presentations.md`
 
-One Markdown file with two sections, Digital Scholarship Workshops and Scholarly Presentations. Newest first, one paragraph per entry:
+One Markdown file, Scholarly Presentations, newest first, one paragraph per entry. (Teaching workshops with their own materials, such as Melbourne, Heidelberg and AMS–NEH, go under "Workshops" in `_data/courses.yml` instead.)
 
 ```markdown
 (with Co-presenter), “Title.” Paper presented at *Conference Name*, Host Institution, City, Month Day, Year. [Video](https://...)

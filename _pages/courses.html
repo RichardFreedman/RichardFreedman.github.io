@@ -5,6 +5,7 @@ permalink: /courses/
 author_profile: true
 redirect_from:
   - /teaching/
+  - /projects/ams-summer/
 ---
 
 {% comment %}
@@ -22,6 +23,11 @@ redirect_from:
         <strong>{% if c.number %}{{ c.number }}: {% endif %}{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</strong>
         {% if c.terms %}<br/><em>{{ c.terms }}</em>{% endif %}
         {% if c.description %}<br/>{{ c.description }}{% endif %}
+        {% if c.sessions %}
+          <ul>
+          {% for s in c.sessions %}<li>{{ s }}</li>{% endfor %}
+          </ul>
+        {% endif %}
         {% if c.syllabus %}<br/><a href="{{ c.syllabus | relative_url }}">Syllabus</a>{% endif %}
       </li>
     {% endfor %}

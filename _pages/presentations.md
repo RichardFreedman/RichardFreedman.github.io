@@ -10,12 +10,6 @@ author_profile: true
 
 Public lectures and pre-concert talks are listed separately on the [Public Lectures and Education]({{ "/public/" | relative_url }}) page.
 
-## Digital Scholarship Workshops
-
-<!-- TODO: add workshops, newest first. Example format (delete this when you add real entries): -->
-
-“Workshop Title.” Workshop led at *Event or Program*, Host Institution, City, Month Day, Year. [Materials](https://...)
-
 ## Scholarly Presentations
 
 “Close and Distant Reading of the Leuven Chansonnier”, *The Digital Edition of Medieval to Early Modern ‘Song’: Methodological and Interpretative Perspectives*, 13–15 May 2025. CESR, Tours, France.

@@ -1,5 +1,5 @@
 ---
-title: "MEI Tools: Python and Jupyter Notebooks for Music Encoding"
+title: "MEI Tools:  from Pen to Screen"
 excerpt: "A Python package for curating and correcting Music Encoding Initiative (MEI) files.
 [GitHub](https://github.com/RichardFreedman/mei_tools)"
 collection: portfolio
