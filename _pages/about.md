@@ -13,7 +13,11 @@ I am Professor of Music and John C. Whitehead '43 Professor of Humanities at Hav
 
 ## Research
 
-**Renaissance music, print and listeners.** My books include *The Chansons of Orlando di Lasso and Their Protestant Listeners: Music, Piety, and Print in Sixteenth-Century France* (University of Rochester Press, 2001) and *Music in the Renaissance* (W. W. Norton, 2012), with its companion anthology. With Jeanice Brooks I edited *A Cultural History of Music in the Renaissance* (Bloomsbury, 2023).
+**Renaissance music, print and listeners.** My books include 
+- *The Chansons of Orlando di Lasso and Their Protestant Listeners: Music, Piety, and Print in Sixteenth-Century France* (University of Rochester Press, 2001)
+-  *Music in the Renaissance* (W. W. Norton, 2012), with its companion anthology
+- With Jeanice Brooks I edited *A Cultural History of Music in the Renaissance* (Bloomsbury, 2023)
+- *More than Mozart: Listening to and Appreciating Classical Music* (Recorded Books/Audible, 2004)
 
 **Digital musicology.** I lead several collaborative projects that bring encoding, editing and computational analysis to early music:
 

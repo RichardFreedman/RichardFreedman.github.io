@@ -22,7 +22,7 @@ Reviewed by:
 - Erika Supria Honisch, *College Music Symposium* 54 (2014).
 - Jennifer S. Thomas, *Journal of Music History Pedagogy* 5 (2014).
 
-*More than Mozart: Listening to and Appreciating Classical Music*. Portable Professor Series. Barnes and Noble / Recorded Books, 2004. Fourteen audio lectures, with musical examples; also available as an electronic download and via streaming platforms.
+*More than Mozart: Listening to and Appreciating Classical Music*. Portable Professor Series.  Recorded Books, 2004. Fourteen audio lectures, with musical examples; also available as an electronic download and via streaming platforms. [Audible](https://www.audible.com/pd/The-Modern-Scholar-Understanding-the-Fundamentals-of-Classical-Music-Audiobook/B0036IPO7M?productID=BK_RECO_002179); [Recorded Books](https://rbmediaglobal.com/audiobook/9781436173933/)
 
 *The Chansons of Orlando di Lasso and Their Protestant Listeners: Music, Piety, and Print in Sixteenth-Century France*. Eastman Studies in Music. Rochester, NY: University of Rochester Press, 2001.
 
