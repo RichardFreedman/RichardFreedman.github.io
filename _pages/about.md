@@ -27,11 +27,13 @@ My work has been supported by major grants from the National Endowment for the H
 - With Jeanice Brooks I edited *A Cultural History of Music in the Renaissance* (Bloomsbury, 2023).
 - *More than Mozart: Listening to and Appreciating Classical Music* (Recorded Books/Audible, 2004).
 
+See [Publications]({{ "/publications/" | relative_url }}) for a complete list of my books, articles, and reviews.
+
 **Digital musicology.** I lead several collaborative projects that bring encoding, editing and computational analysis to early music:
 
 - **[Citations: The Renaissance Imitation Mass (CRIM)](https://crimproject.org)**: digital editions, analysis and commentary on imitation Masses and their models. I co-direct it with David Fiala (CESR, Tours).
 - **[CRIM Intervals](https://github.com/HCDigitalScholarship/intervals)**: a Python toolkit for finding patterns in encoded scores.
-- **[The Lost Voices Project](https://digitalduchemin.org)**: digital editions and reconstructions of the Chansons nouvelles issued by the Parisian printed Nicolas Du Chemin during the years around 1500.
+- **[The Lost Voices Project](https://digitalduchemin.org)**: digital editions and reconstructions of the Chansons nouvelles issued by the Parisian printer Nicolas Du Chemin during the years around 1500.
 
 See [Projects]({{ "/projects/" | relative_url }}) for more.
 
