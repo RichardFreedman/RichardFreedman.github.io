@@ -14,3 +14,6 @@ CRIM brings together encoded scores of sixteenth-century imitation Masses and th
 - American Council of Learned Societies, Digital Extensions Grant: *Extending the CRIM Community of Digital Music Scholarship* (2020–2023)
 
 Project site: [crimproject.org](https://crimproject.org)
+
+Revied by Emiliano Ricciardi, *Journal of the American Musicological Society* (2024) 77 (3): 863–875.
+[https]://doi.org/10.1525/jams.2024.77.3.863](https://doi.org/10.1525/jams.2024.77.3.863)
