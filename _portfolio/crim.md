@@ -15,5 +15,5 @@ CRIM brings together encoded scores of sixteenth-century imitation Masses and th
 
 Project site: [crimproject.org](https://crimproject.org)
 
-Revied by Emiliano Ricciardi, *Journal of the American Musicological Society* (2024) 77 (3): 863–875.
+Reviewed by Emiliano Ricciardi, *Journal of the American Musicological Society* (2024) 77 (3): 863–875.
 [https]://doi.org/10.1525/jams.2024.77.3.863](https://doi.org/10.1525/jams.2024.77.3.863)

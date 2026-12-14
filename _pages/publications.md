@@ -15,7 +15,9 @@ Entries marked **Digital Supplement** have interactive figures, notebooks and mu
 
 *A Cultural History of Music in the Renaissance*, ed. Jeanice Brooks and Richard Freedman. A Cultural History of Music, 3. London: Bloomsbury, 2023.
 
-*Music in the Renaissance*. Music in Western Culture, 2. New York: W. W. Norton, 2012. With a companion *Anthology of Renaissance Music*. Spanish translation: *La música en el Renacimiento* (Tres Cantos, Spain: Ediciones Akal, 2018). Digital resources: [bit.ly/2UB2ZAw](http://bit.ly/2UB2ZAw) and [bit.ly/2EqrJGP](http://bit.ly/2EqrJGP).
+*Music in the Renaissance*. Music in Western Culture, 2. New York: W. W. Norton, 2012. With a companion *Anthology of Renaissance Music*. Spanish translation: *La música en el Renacimiento* (Tres Cantos, Spain: Ediciones Akal, 2018).  
+
+- [Chapter Study Sheets, Readings, Facsimiles, Playlists](http://bit.ly/2UB2ZAw)
 
 Reviewed by:
 - Tess Knighton, *Early Music* 41 (2013), 665–67.
